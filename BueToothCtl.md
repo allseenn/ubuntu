@@ -14,45 +14,46 @@ bluetoothctl
 
 ### Torn bluetooth adapter on
 
-```[bluetooth]
+```bluetoothctl
 power on
 agent on
 ```
 
 ### Scan on
 
-```[bluetooth]
+```bluetoothctl
 scan on
 ```
 
 ### Pair device
 
-```[bluetooth]
-pair <MAC>
+```bluetoothctl
+pair 2E:92:C3:98:4C:64
 ```
 
 ### Make device trusted
 
-```[bluetooth]
-trust <MAC>
+```bluetoothctl
+trust 2E:92:C3:98:4C:64
 ```
 
 ### Connect device
 
-```[bluetooth]
-connect <MAC>
+```bluetoothctl
+connect 2E:92:C3:98:4C:64
 ```
 
 ### List paired devices
 
-```[bluetooth]
-paired-devices
+```bluetoothctl
+# paired-devices
+devices Paired
 ```
 
 ### Remove paired device
 
-```[bluetooth]
-remove <MAC>
+```bluetoothctl
+remove 2E:92:C3:98:4C:64
 ```
 
 ## Troubleshooting
