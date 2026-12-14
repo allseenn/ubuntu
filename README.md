@@ -51,3 +51,5 @@
 ### 25. [Instruction](MarkDownEmmet.md) how to add emmet support in md files for VSC
 
 ### 26. [Instruction](./Fail2Ban.md) how to work and configure Fail2Ban
+
+### 27. [Instruction](./samsung-ue19d4020.md) how to configure video out with HDMI on card Radeon HD 7570 (TURKS) after electric failure (uprising shock)
